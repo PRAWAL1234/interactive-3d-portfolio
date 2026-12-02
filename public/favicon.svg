@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <rect width="64" height="64" rx="16" fill="#09090b" />
+  <rect x="2" y="2" width="60" height="60" rx="14" stroke="#38e1b2" stroke-opacity="0.35" stroke-width="2" />
+  <text x="11" y="42" fill="#ffffff" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="25" font-weight="900" letter-spacing="-1">PW</text>
+  <circle cx="52" cy="39" r="3.5" fill="#38e1b2" />
+</svg>
